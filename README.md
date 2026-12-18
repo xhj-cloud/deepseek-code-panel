@@ -444,7 +444,7 @@ python3 -m py_compile server.py outline.py
 
 ## License
 
-[CC BY-NC 4.0](LICENSE) © 2026 [xhj-cloud](https://github.com/xhj-cloud)
+[AGPL-3.0](LICENSE) © 2026 [xhj-cloud](https://github.com/xhj-cloud)
 
-本项目采用 CC BY-NC 4.0（署名-非商业性使用）协议开源：可以自由查看、使用、修改和分发，但**禁止任何商业用途**。
+本项目采用 AGPL-3.0（GNU Affero General Public License v3.0）协议开源：您可以自由查看、使用、修改和分发（包括商业用途），但通过网络提供服务或分发修改版本时，必须向用户或公众提供完整的源代码。
 
